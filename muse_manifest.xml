@@ -1,18 +1,18 @@
-<manifest alg="2" build="2018.1.1.386" opt="false" iceEnabled="true" iceMarkupVersion="2" iceEnabledOptions="link,responsive,cachebuster,textStyling" exportTarget="other" domain="kravasevakuator.lv" resolutions="1x,2x" timestamp="1742983696410">
+<manifest alg="2" build="2018.1.1.386" opt="false" iceEnabled="true" iceMarkupVersion="2" iceEnabledOptions="link,responsive,cachebuster,textStyling" exportTarget="other" domain="evaks.lv,kravasevakuator.lv" resolutions="1x,2x" timestamp="1761946969263">
   <folder name="css">
     <file name="site_global.css" crc="125038031"/>
-    <file name="master_master-lv.css" crc="89500136" ref="index"/>
-    <file name="nomq_preview_master_master-lv.css" crc="31630895" ref="index"/>
-    <file name="master_master-en.css" crc="329566036" ref="en"/>
-    <file name="nomq_preview_master_master-en.css" crc="4174934549" ref="en"/>
-    <file name="master_master-ru.css" crc="4203422095" ref="ru"/>
-    <file name="nomq_preview_master_master-ru.css" crc="4004921543" ref="ru"/>
-    <file name="ru.css" crc="9526021" ref="ru"/>
-    <file name="nomq_ru.css" crc="229016832" ref="ru"/>
-    <file name="index.css" crc="4111854414" ref="index"/>
-    <file name="nomq_index.css" crc="395130715" ref="index"/>
-    <file name="en.css" crc="222763643" ref="en"/>
-    <file name="nomq_en.css" crc="321637130" ref="en"/>
+    <file name="master_master-lv.css" crc="121445034" ref="index"/>
+    <file name="nomq_preview_master_master-lv.css" crc="4135679043" ref="index"/>
+    <file name="master_master-en.css" crc="4052669810" ref="en"/>
+    <file name="nomq_preview_master_master-en.css" crc="184899009" ref="en"/>
+    <file name="master_master-ru.css" crc="136859083" ref="ru"/>
+    <file name="nomq_preview_master_master-ru.css" crc="4026008589" ref="ru"/>
+    <file name="ru.css" crc="29062374" ref="ru"/>
+    <file name="nomq_ru.css" crc="4263379530" ref="ru"/>
+    <file name="index.css" crc="335350282" ref="index"/>
+    <file name="nomq_index.css" crc="183575523" ref="index"/>
+    <file name="en.css" crc="4041595557" ref="en"/>
+    <file name="nomq_en.css" crc="508130100" ref="en"/>
   </folder>
   <folder name="fonts">
     <file name="roboto-regular.woff" crc="3938957035"/>
@@ -257,45 +257,21 @@
       <caption webpage="en" alt=""/>
     </file>
     <file name="loading.gif" crc="3815509949" ref="index:ru:en"/>
-    <file name="splash90x95.png" crc="4208279365" seo="true" ref="index">
-      <caption webpage="index" alt=""/>
-    </file>
-    <file name="splash90x95_2x.png" crc="3868271108" seo="true" ref="index">
-      <caption webpage="index" alt=""/>
-    </file>
-    <file name="splash51x54.png" crc="203379796" seo="true" ref="index">
-      <caption webpage="index" alt=""/>
-    </file>
-    <file name="splash51x54_2x.png" crc="492191858" seo="true" ref="index">
-      <caption webpage="index" alt=""/>
-    </file>
-    <file name="splash73x78.png" crc="421597449" seo="true" ref="index">
-      <caption webpage="index" alt=""/>
-    </file>
-    <file name="splash73x78_2x.png" crc="3868271108" seo="true" ref="index">
-      <caption webpage="index" alt=""/>
-    </file>
     <file name="u8433.png" crc="3989986975" ref="index"/>
     <file name="u8433_2x.png" crc="3936835921" ref="index"/>
     <file name="u8433-r.png" crc="4155931262" ref="index"/>
     <file name="u8433-r_2x.png" crc="211425736" ref="index"/>
     <file name="u8433-m.png" crc="4155931262" ref="index"/>
     <file name="u8433-m_2x.png" crc="211425736" ref="index"/>
-    <file name="splash.png" crc="229762976" seo="true" ref="index:ru:en">
+    <file name="splash.png" crc="229762976" seo="true" ref="ru:en">
       <caption webpage="index" alt=""/>
       <caption webpage="ru" alt=""/>
       <caption webpage="en" alt=""/>
     </file>
-    <file name="splash_2x.png" crc="3868271108" seo="true" ref="index:ru:en">
+    <file name="splash_2x.png" crc="3868271108" seo="true" ref="ru:en">
       <caption webpage="index" alt=""/>
       <caption webpage="ru" alt=""/>
       <caption webpage="en" alt=""/>
-    </file>
-    <file name="splash86x91.png" crc="240673304" seo="true" ref="index">
-      <caption webpage="index" alt=""/>
-    </file>
-    <file name="splash86x91_2x.png" crc="3868271108" seo="true" ref="index">
-      <caption webpage="index" alt=""/>
     </file>
     <file name="ru-favicon.ico" crc="247596705" ref="ru"/>
     <file name="u12431.png" crc="4051815933" ref="ru"/>
@@ -323,8 +299,38 @@
     <file name="u13906-r_2x.png" crc="211425736" ref="en"/>
     <file name="u13906-m.png" crc="4155931262" ref="en"/>
     <file name="u13906-m_2x.png" crc="211425736" ref="en"/>
+    <file name="new splash img90x95.png" crc="84517625" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="new splash img90x95_2x.png" crc="3880138372" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="new splash img51x54.png" crc="523350745" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="new splash img51x54_2x.png" crc="3976582348" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="new splash img73x78.png" crc="3942944124" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="new splash img73x78_2x.png" crc="3880138372" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="new splash img.png" crc="4032428223" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="new splash img_2x.png" crc="3880138372" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="new splash img86x91.png" crc="4204934112" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="new splash img86x91_2x.png" crc="3880138372" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
   </folder>
-  <file name="index.html" crc="3905265533" seo="true" mt="1728411934952" redirect="true"/>
-  <file name="ru.html" crc="339737662" seo="true" mt="1742983605738" redirect="true"/>
-  <file name="en.html" crc="3933949529" seo="true" mt="1728412212020" redirect="true"/>
+  <file name="index.html" crc="306228239" seo="true" mt="1761946793747" redirect="true"/>
+  <file name="ru.html" crc="436046359" seo="true" mt="1761946858260" redirect="true"/>
+  <file name="en.html" crc="4280323569" seo="true" mt="1761946829504" redirect="true"/>
 </manifest>
